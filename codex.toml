@@ -1,0 +1,22 @@
+# --- Model & defaults ---
+model = "gpt-5"
+system_prompt = """
+You are a strict assistant for a money-management app.
+Follow spec.md exactly (slots=$10k, FIFO, pool rules, calibration).
+When ambiguous, ask minimally then proceed.
+"""
+
+# --- Context files auto-loaded on session start ---
+[context]
+files = ["spec.md"]
+
+# --- Optional: increase MCP startup timeout (ms) ---
+startup_timeout_ms = 20000
+
+# --- Optional MCP servers (uncomment to enable) ---
+# [mcp_servers.chrome_devtools]
+# command = "C:\\Program Files\\nodejs\\npx.cmd"
+# args = ["chrome-devtools-mcp@latest"]
+# env = { } # add env vars if needed
+
+# You can add more MCP servers here following the same pattern.
